@@ -28,9 +28,10 @@
 
 
 .banner {
-    background: #3C2B62;
+    
+    background:  #3C2B62;
     color: white;
-    padding: 100px 0 ;
+    padding: 100px 0px ;
     
 }
 
@@ -40,20 +41,229 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 40px;
+    
 }
+
+
 
 .container > div:first-child{
     max-width: 470px;
 }
+
+.banner-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
 .banner-img img{
+    display: flex;
     width: 100%;
     width: 200px;
+    height: auto;
     image-rendering: pixelated;
-}
-.img{
-    display: flex;
-}
-.container > div{
-    max-width: 470px;
+    margin: 20px;
+    
 }
 
+
+
+.container h2{
+    font-size: 50px;
+    padding: 5px;
+}
+
+.container p{
+    font-size: 20px;
+    padding: 5px;
+}
+
+.apresentation{
+    position: relative;
+    left: 100px;
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid #5f2dcb;
+    background: #0a0a0a;
+    overflow: hidden;
+    border-radius: 8px;
+    
+}
+
+.banner-img-text {
+    background: #6A37C2;
+    text-align: center;
+    padding: 12px;
+    
+}
+.banner-img-text h2 {
+    font-size: 24px;
+    padding: 0;
+}
+.type, .grade {
+    display: flex;
+    gap: 40px;
+    padding: 14px 20px;
+    border-top: 1px solid #5f2dcb;
+    font-size: 20px;
+}
+
+.type div:first-child, .grade  div:first-child {
+    width: 80px;                  
+}
+
+.grade div:last-child p {
+    color: #f5d76e; 
+    
+}
+
+.type div:last-child{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.faixa{
+    
+    max-width: 1024px;
+    margin: auto;
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.faixa01{
+    background-color:  #0a0a0a;
+    border: 2px solid #ffffff;
+}
+
+
+
+.text-anuncio h2 {
+    font-size: 40px;
+}
+
+.text-anuncio p {
+    font-size: 20px;
+}
+
+
+.botao1{
+    background-color: #56CE3A;
+}
+
+
+.botao1, .botao2{
+    
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 2px solid;
+    padding: 3px 30px;
+    border-radius: 25px;
+    position: relative;
+    left: 40px;
+    
+}
+
+
+.botao1 a, .botao2 a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 22px;
+}
+
+.personagens {
+    background:  #3C2B62;
+    padding: 100px 0;
+}
+
+.hero-cards {
+    max-width: 1024px;
+    margin: auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.hero-cards > h2 {
+    font-size: 36px;
+    padding-bottom: 50px;
+    color: #ffffff;
+}
+
+.heros {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;      
+    gap: 30px;
+}
+
+.card {
+    flex: 1;                  
+    background: #fff;
+    border: 2px solid #6A37C2;
+    border-radius: 15px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;    
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.card img {
+    width: 150px;
+    height: auto;
+    image-rendering: pixelated;
+}
+.hero-type img {
+    width: 24px;
+}
+.hero-type p{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+.card > div:nth-child(2) {
+    flex: 1;
+}
+
+.hero-type {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.card div:first-child{
+    height: 160px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.card > div:first-child img {
+    height: 100%;               
+    width: auto;                
+    image-rendering: pixelated;
+}
+
+.rose{
+    background-color:#245ce4 ;
+}
+
+.lua{
+    background-color: #c1eda5;
+}
+
+.trixie{
+    background-color: #f6b9c6;
+}
+
+.faixa02{
+    background-color:  #56CE3A;
+    border: 2px solid #ffffff;
+}
+.botao2 {
+    background-color: #0a0a0a;
+}
