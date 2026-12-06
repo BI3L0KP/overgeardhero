@@ -123,6 +123,9 @@
     align-items: center;
     gap: 8px;
 }
+.type div:last-child img{
+    width: 24px;
+}
 
 .faixa{
     
@@ -174,6 +177,7 @@
     text-decoration: none;
     color: #fff;
     font-size: 22px;
+    font-weight: 600;
 }
 
 .personagens {
@@ -240,6 +244,7 @@
     height: 160px;
     display: flex;
     align-items: flex-end;
+    
 }
 
 .card > div:first-child img {
@@ -265,5 +270,5 @@
     border: 2px solid #ffffff;
 }
 .botao2 {
-    background-color: #0a0a0a;
+    background-color: #671d23;
 }
