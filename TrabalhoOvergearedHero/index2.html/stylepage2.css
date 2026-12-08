@@ -30,6 +30,7 @@ header {
     display: flex;
     align-items: center;
     gap: 20px;
+    padding: 20px 0px;
 
 }
 
@@ -37,7 +38,7 @@ header {
 
     width: 100%;
     height: 60px;
-    image-rendering: pixelated;
+    
 }
 .logo span{
     color: #543c64;
@@ -68,6 +69,7 @@ header nav a {
     display: flex;
     flex-direction: column;
     align-items: center;
+
     
 }
 
@@ -78,27 +80,39 @@ header nav a {
 
 .copy{
     width: 100%;
-    padding: 50px 0;
+    padding: 20px 0;
+    border-top: 2px solid #233032;
 }
 .text02 {
     width: 100%;
-    padding: 50px 0;
+    padding: 40px 0;
+    border-top: 2px solid #233032;
 }
 
-contacts{
-    max-width: 1200px;
+.contacts{
+    max-width: 1400px;
     margin: auto;
-    padding: 10px;
+    padding: 10px 20px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
+}
+
+.contacts > div {
+    flex: 1;
+    text-align: center;
+
+}
+
+.contacts > div p {
+    font-size: 20px;
 }
 
 
 .copys{
-    max-width: 1200px;
+    max-width: 1400px;
     margin: auto;
-    padding: 10px;
+    padding: 20px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -109,9 +123,20 @@ contacts{
     color: #fff;
 }
 
+.credits {
+    display: flex;
+    align-items: flex-end;
+    align-items: center;
+    gap: 8px;
+}
 
-
-
+.text02 img{
+    image-rendering: pixelated;
+    width: auto;
+    height: 50px;
+    position: relative;
+    
+}
 
 
 
