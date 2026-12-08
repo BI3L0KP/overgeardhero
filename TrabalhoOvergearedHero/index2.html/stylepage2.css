@@ -32,6 +32,7 @@ header {
     gap: 20px;
     padding: 20px 0px;
 
+
 }
 
 .logo img {
@@ -69,6 +70,7 @@ header nav a {
     display: flex;
     flex-direction: column;
     align-items: center;
+    border-top:4px solid #233032;
 
     
 }
@@ -85,8 +87,8 @@ header nav a {
 }
 .text02 {
     width: 100%;
-    padding: 40px 0;
-    border-top: 2px solid #233032;
+    padding: 50px 0;
+    
 }
 
 .contacts{
@@ -112,7 +114,7 @@ header nav a {
 .copys{
     max-width: 1400px;
     margin: auto;
-    padding: 20px 0;
+    padding: 40px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -137,6 +139,59 @@ header nav a {
     position: relative;
     
 }
+.download {
+    border-top: 4px solid #233032;
+    background:  #3C2B62;
+    color: white;
+    padding: 100px 0px ;
+    
+}
+
+.download-container{
+    max-width: 1024px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    
+}
 
 
 
+.download-container div:last-child img{
+    image-rendering: pixelated;
+    width: 100px;
+    height: 100px;
+
+}
+.download-acao{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #3c2c4c;
+    border: 2px solid #fff;
+    border-radius: 25px;
+    padding: 3px 30px;
+    flex-shrink: 0;
+
+}
+.download-acao a {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+}
+.download-texto h2 {
+    font-size: 40px;
+    padding: 5px;         
+}
+
+.text01 {
+    font-size: 30px;
+}
+
+.logo div:last-child img {
+    image-rendering: pixelated;
+    width: 100%;
+    height: 60px;
+}
